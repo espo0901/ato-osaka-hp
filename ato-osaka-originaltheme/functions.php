@@ -1,4 +1,5 @@
 <?php
+
 /**
  * ATO Osaka Original theme functions.
  * PHP 7.4 でも動く書き方に限定する（移行時のPHP最新化前でも有効化できるため）。

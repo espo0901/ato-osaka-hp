@@ -6,11 +6,11 @@
   <div class="site-footer__inner">
     <?php
     wp_nav_menu(array(
-        'theme_location' => 'footer',
-        'menu_class'     => 'footer-menu',
-        'container'      => false,
-        'fallback_cb'    => false,
-        'depth'          => 1,
+      'theme_location' => 'footer',
+      'menu_class'     => 'footer-menu',
+      'container'      => false,
+      'fallback_cb'    => false,
+      'depth'          => 1,
     ));
     ?>
     <p class="site-footer__copy">Copyright &copy; <?php echo esc_html(date_i18n('Y')); ?> <?php bloginfo('name'); ?></p>
@@ -18,4 +18,5 @@
 </footer>
 <?php wp_footer(); ?>
 </body>
+
 </html>

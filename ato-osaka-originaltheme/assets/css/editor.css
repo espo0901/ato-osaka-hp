@@ -2,4 +2,8 @@
    本体は main.css と同じクラス名を使う（パターン側で付与）。 */
 @import url("main.css");
 
-.editor-styles-wrapper { font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif; }
+.editor-styles-wrapper {
+  font-family:
+    "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", Meiryo,
+    sans-serif;
+}
