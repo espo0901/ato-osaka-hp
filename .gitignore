@@ -1,0 +1,14 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# WordPress local
+wp-config.php
+uploads/
+*.log
+
+# Secrets / local env
+.env
+.env.*
